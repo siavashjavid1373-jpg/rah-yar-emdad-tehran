@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://siavashjavid1373-jpg.github.io/rah-yar-emdad-tehran/sitemap.xml
